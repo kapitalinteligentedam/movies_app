@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:movies_app/home_screen.dart';
+import 'package:movies_app/screens/home_screen.dart';
+import 'package:movies_app/screens/pelicula_screen.dart';
 
 void main() {
   runApp(const MainApp());
@@ -20,7 +21,7 @@ class MainApp extends StatelessWidget {
           foregroundColor: Colors.lightBlueAccent
         )
       ),
-      home: HomeScreen()
+      home: PeliculaScreen()
     );
   }
 }
